@@ -23,11 +23,11 @@ info:
 # Docs: https://redefine-docs.ohevan.com/basic/defaults
 defaults:
   # Favicon
-  favicon: /images/favicon copy.ico
+  favicon: /images/toux.png
   # Site logo
   logo:
   # Site avatar
-  avatar: /images/favicon copy.ico
+  avatar: /images/toux.png
 # IMAGE CONFIGURATION <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< end
 
 # COLORS >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> start
@@ -170,16 +170,18 @@ home_banner:
     style: default # default, reverse, center
     # Social links
     links:
-      github: https://github.com/ydtq # your GitHub URL
-      instagram: https://www.instagram.com/hiydtq # your Instagram URL
-      zhihu: # your ZhiHu URL
-      twitter: https://x.com/yuditianqi # your twitter URL
-      email: a@ydtq.me # your email
-      # ...... # you can add more
+      - icon: github
+        url: https://github.com/ydtq # your GitHub URL
+      - icon: instagram
+        url: https://www.instagram.com/hiydtq # your Instagram URL
+      - icon: twitter
+        url: https://x.com/yuditianqi # your twitter URL
+      - icon: email
+        url: a@ydtq.me # your email
     # Social links with QRcode drawers
     qrs:
-      weixin: # your Wechat QRcode image URL
-      # ...... # you can add more
+      - icon: weixin
+        qr:
 # HOME BANNER <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< end
 
 # NAVIGATION BAR >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> start
